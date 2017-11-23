@@ -7,5 +7,4 @@ Features/Benefits:
 * Changes/commits per user
 * blame (future)
 
-Also see
-https://github.com/larshp/abapGit/wiki/Using-abapGit-and-abapGitServer-for-regular-backup
+Also see http://docs.abapgit.org/guide-regular-backup.html
